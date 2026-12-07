@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Adlany's</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <nav class="rail">
+    <div class="logo" title="Adlany's">A</div>
+    <button class="rbtn" data-tab="icons" data-icon="shape-outline" title="Icons"></button>
+    <button class="rbtn" data-tab="shadow" data-icon="box-shadow" title="Shadow"></button>
+    <button class="rbtn" data-tab="layouts" data-icon="view-dashboard-outline" title="Layouts"></button>
+    <button class="rbtn" data-tab="guides" data-icon="border-inside" title="Guides"></button>
+    <button class="rbtn" data-tab="showcase" data-icon="cards-outline" title="Showcase"></button>
+    <button class="rbtn" data-tab="slice" data-icon="content-cut" title="Slice"></button>
+    <button class="rbtn" data-tab="textures" data-icon="texture-box" title="Textures"></button>
+    <button class="rbtn" data-tab="anchor" data-icon="anchor" title="Anchor point"></button>
+    <div class="grow"></div>
+    <button class="rbtn" data-tab="settings" data-icon="cog-outline" title="Settings"></button>
+  </nav>
+
+  <main>
+    <section class="view" id="view-icons">
+      <div class="vh"><h1>Icons</h1><span class="meta" id="icCount"></span></div>
+      <div class="scroll" id="icScroll"></div>
+      <div class="actions">
+        <button class="btn hidden" id="icUpdate" title="Rebuild the selected Social Set group with these settings">Update group</button>
+        <button class="btn primary grow" id="icInsert" data-icon="download"><span id="icInsertLabel">Insert icon</span></button>
+        <button class="btn icon" id="icFav" title="Add to favorites"></button>
+        <button class="btn icon hidden" id="icMore2" title="Styles and export" data-icon="dots-horizontal"></button>
+      </div>
+    </section>
+
+    <section class="view" id="view-shadow">
+      <div class="vh"><h1>Shadow</h1><span class="meta" id="shMeta"></span></div>
+      <div class="scroll" id="shScroll"></div>
+      <div class="actions">
+        <button class="btn primary grow" id="shGo" data-icon="plus"><span id="shGoLabel">Add shadow</span></button>
+        <button class="btn icon" id="shRemove" title="Remove the shadow of the selected layer" data-icon="delete-outline"></button>
+      </div>
+    </section>
+
+    <section class="view" id="view-layouts">
+      <div class="vh"><h1>Layouts</h1><span class="meta" id="ltMeta"></span></div>
+      <div class="scroll" id="ltScroll"></div>
+      <div class="actions">
+        <button class="btn primary grow" id="ltApply" data-icon="check"><span>Apply to document</span></button>
+        <button class="btn icon" id="ltMenu" title="More" data-icon="dots-horizontal"></button>
+      </div>
+    </section>
+
+    <section class="view" id="view-guides">
+      <div class="vh"><h1>Guides</h1><span class="meta" id="gdMeta"></span></div>
+      <div class="scroll" id="gdScroll"></div>
+      <div class="actions">
+        <button class="btn primary grow" id="gdApply" data-icon="check"><span>Apply guides</span></button>
+        <button class="btn icon" id="gdClear" title="Clear all guides" data-icon="delete-outline"></button>
+      </div>
+    </section>
+
+    <section class="view" id="view-showcase">
+      <div class="vh"><h1>Showcase</h1><span class="meta" id="scMeta"></span></div>
+      <div class="scroll" id="scScroll"></div>
+      <div class="actions">
+        <button class="btn" id="scUpdate" title="Rebuild the selected Adlany's Showcase group in the open document">Update group</button>
+        <button class="btn primary grow" id="scGo" data-icon="export-variant"><span>Create</span></button>
+        <button class="btn icon" id="scPng" title="Save as PNG" data-icon="content-save-outline"></button>
+      </div>
+    </section>
+
+    <section class="view" id="view-slice">
+      <div class="vh"><h1>Slice</h1><span class="meta" id="slMeta"></span></div>
+      <div class="scroll" id="slScroll"></div>
+      <div class="actions">
+        <button class="btn" id="slUpdate" title="Rebuild the selected Adlany's Slice group">Update group</button>
+        <button class="btn primary grow" id="slGo" data-icon="content-cut"><span>Create pieces</span></button>
+      </div>
+    </section>
+
+    <section class="view" id="view-textures">
+      <div class="vh"><h1>Textures</h1><span class="meta" id="txMeta"></span></div>
+      <div class="scroll" id="txScroll"></div>
+      <div class="actions">
+        <button class="btn primary grow" id="txApply" data-icon="texture-box"><span>Apply texture</span></button>
+      </div>
+    </section>
+
+    <section class="view" id="view-anchor">
+      <div class="vh"><h1>Anchor point</h1><span class="meta" id="anMeta"></span></div>
+      <div class="scroll" id="anScroll"></div>
+      <div class="actions">
+        <button class="btn grow" id="anZero">Reset to 0,0</button>
+        <button class="btn grow" id="anCenter">Center in comp</button>
+      </div>
+    </section>
+
+    <section class="view" id="view-settings">
+      <div class="vh"><h1>Settings</h1><span class="meta" id="stMeta">Adlany's 1.1</span></div>
+      <div class="scroll" id="stScroll"></div>
+    </section>
+  </main>
+
+  <div class="menu" id="menu"></div>
+  <div class="modal" id="modal"><div class="modal-box" id="modalBox"></div></div>
+  <div class="toast" id="toast"></div>
+  <div class="busy" id="busy"><div class="spinner"></div><div id="busyText">Working…</div></div>
+</div>
+
+<script src="js/ui-icons.js"></script>
+<script src="js/core.js"></script>
+<script src="js/geo.js"></script>
+<script src="js/svgpath.js"></script>
+<script src="js/svgshapes.js"></script>
+<script src="js/flaticon.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/shadow.js"></script>
+<script src="js/layouts.js"></script>
+<script src="js/guides.js"></script>
+<script src="js/render3d.js"></script>
+<script src="js/showcase.js"></script>
+<script src="js/slice.js"></script>
+<script src="js/textures.js"></script>
+<script src="js/anchor.js"></script>
+<script src="js/settings.js"></script>
+</body>
+</html>

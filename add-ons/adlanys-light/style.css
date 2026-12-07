@@ -1,0 +1,11 @@
+.lt-prev { display: flex; justify-content: center; }
+.lt-prev canvas { border-radius: 14px; cursor: crosshair; display: block; }
+.lt-row { display: flex; align-items: center; padding: 6px 8px; border-radius: 10px; cursor: pointer; font-size: 12px; }
+.lt-row > * + * { margin-left: 7px; }
+.lt-row:hover { background: var(--s2); }
+.lt-row.on { background: var(--s2); box-shadow: inset 0 0 0 1px var(--lime); }
+.lt-row.off .grow { opacity: .45; text-decoration: line-through; }
+.lt-dot { width: 12px; height: 12px; border-radius: 50%; flex: none; box-shadow: 0 0 0 1px rgba(255,255,255,.25); }
+.lt-row .tag { display: inline-block; font-size: 9px; text-transform: uppercase; letter-spacing: .5px; padding: 1px 5px; border-radius: 6px; background: var(--lime-soft); color: var(--lime); }
+.lt-row .btn.xs { height: 26px; width: 26px; padding: 0; border-radius: 8px; }
+.lt-row .btn.xs svg.i { width: 15px; height: 15px; }

@@ -1,0 +1,31 @@
+.mk-body > * + * { margin-top: 10px; }
+.mk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); grid-gap: 8px; }
+.mk-tile { height: 80px; border-radius: 10px; background: var(--s2); overflow: hidden; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: inset 0 0 0 1px rgba(255,255,255,.06); }
+.mk-tile img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mk-tile svg.i { width: 20px; height: 20px; fill: var(--mu); }
+.mk-tile.on { box-shadow: 0 0 0 2px var(--lime); }
+.mk-tile.mk-add { background: transparent; border: 1px dashed var(--ln); color: var(--mu); box-shadow: none; }
+.mk-tile:hover { box-shadow: 0 0 0 2px var(--lime); }
+.mk-slot { display: flex; align-items: center; padding: 7px; border-radius: 10px; background: var(--s2); margin-top: 8px; font-size: 12px; }
+.mk-slot > * + * { margin-left: 8px; }
+.mk-slot .grow { min-width: 0; }
+.mk-slot .grow > div { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mk-slot .btn.xs { height: 26px; padding: 0 8px; max-width: 46%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 11px; }
+.mk-slot .btn.xs.on { color: var(--lime); border-color: var(--lime); }
+.mk-mini { position: relative; width: 34px; height: 26px; border-radius: 5px; background: #3a3a45; flex: none; overflow: hidden; }
+.mk-mini > div { position: absolute; background: var(--lime); border-radius: 2px; opacity: .85; }
+.mk-list { max-height: 260px; overflow-y: auto; border: 1px solid var(--ln); border-radius: 10px; }
+.mk-row { display: flex; align-items: center; padding: 6px 8px; font-size: 12px; cursor: pointer; }
+.mk-row > * + * { margin-left: 8px; }
+.mk-row + .mk-row { border-top: 1px solid var(--ln); }
+.mk-row .grow { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mk-th { width: 38px; height: 28px; border-radius: 5px; background: var(--s2) center / cover no-repeat; flex: none; }
+.mk-chiplist { display: flex; flex-wrap: wrap; }
+.mk-chiplist > * { margin: 0 6px 6px 0; }
+.mk-x { margin-left: 6px; opacity: .7; cursor: pointer; }
+.mk-folder { display: flex; align-items: center; padding: 7px 10px; border-radius: 10px; background: var(--s2); font-size: 12px; }
+.mk-folder > * + * { margin-left: 8px; }
+.mk-folder svg.i { width: 16px; height: 16px; fill: var(--mu); }
+.mk-folder .grow { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mk-step { font-size: 12px; padding: 4px 0; }
+.chip .cnt { font-size: 10px; opacity: .6; }

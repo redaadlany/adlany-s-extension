@@ -1,0 +1,2 @@
+var ADL_ICONS = [];
+var ADL_ICON_CATS = [["social", "Social"], ["arrows", "Arrows"], ["business", "Business"], ["shop", "Shopping"], ["food", "Food"], ["travel", "Travel"], ["media", "Media"], ["comm", "Communication"], ["nature", "Nature"], ["files", "Files & editing"], ["people", "People"], ["tech", "Tech"], ["health", "Health"], ["edu", "Education"], ["home", "Home & life"], ["sports", "Sports"], ["ui", "Shapes & UI"]];

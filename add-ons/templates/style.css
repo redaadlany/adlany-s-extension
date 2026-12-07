@@ -1,0 +1,25 @@
+.tp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); grid-gap: 10px; }
+.tp-card { cursor: pointer; min-width: 0; }
+.tp-th { position: relative; height: 112px; border-radius: 11px; background: var(--s2); overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: inset 0 0 0 1px rgba(255,255,255,.06); }
+.tp-th.sel { background-color: #2a2a33; background-image: linear-gradient(45deg, #24242c 25%, transparent 25%, transparent 75%, #24242c 75%), linear-gradient(45deg, #24242c 25%, transparent 25%, transparent 75%, #24242c 75%); background-size: 14px 14px; background-position: 0 0, 7px 7px; }
+.tp-th img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+.tp-th svg.i { width: 22px; height: 22px; fill: var(--mu); }
+.tp-card.on .tp-th { box-shadow: 0 0 0 2px var(--lime); }
+.tp-card:hover .tp-th { box-shadow: 0 0 0 2px var(--lime); }
+.tp-add .tp-th { background: transparent; border: 1px dashed var(--ln); color: var(--mu); box-shadow: none; text-align: center; padding: 8px; box-sizing: border-box; }
+.tp-add .tp-th span { margin-top: 6px; }
+.tp-badge { position: absolute; left: 6px; bottom: 6px; font-size: 9px; text-transform: uppercase; letter-spacing: .5px; padding: 2px 6px; border-radius: 6px; background: rgba(22,22,29,.8); color: var(--lime); }
+.tp-name { font-size: 12px; margin-top: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tp-meta { font-size: 11px; color: var(--mu); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tp-fields { max-height: 300px; overflow-y: auto; }
+.tp-frow { display: flex; align-items: center; padding: 4px 0; }
+.tp-frow > * + * { margin-left: 8px; }
+.tp-frow > svg.i { width: 16px; height: 16px; fill: var(--lime); flex: none; }
+.tp-frow .switch .txt { display: none; }
+.tp-pick { display: flex; align-items: center; padding: 7px 10px; border-radius: 10px; background: var(--s2); font-size: 12px; }
+.tp-pick > * + * { margin-left: 8px; }
+.tp-pick > svg.i { width: 16px; height: 16px; fill: var(--mu); }
+textarea.field { height: auto; padding-top: 8px; resize: vertical; font: inherit; }
+.chip .cnt { font-size: 10px; opacity: .6; }
+.tp-app { position: absolute; right: 6px; top: 6px; font-size: 10px; font-weight: 600; padding: 2px 5px; border-radius: 5px; background: #16161d; color: #ff9a00; box-shadow: inset 0 0 0 1px #ff9a00; }
+.tp-app.ps { color: #31a8ff; box-shadow: inset 0 0 0 1px #31a8ff; }

@@ -1,0 +1,20 @@
+.br-head { padding: 12px; }
+.br-top { display: flex; align-items: center; }
+.br-top > * + * { margin-left: 10px; }
+.br-title { font-weight: 600; font-size: 13px; }
+.br-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--mu); flex: none; }
+.br-dot.on { background: var(--lime); box-shadow: 0 0 0 4px rgba(200,245,96,.15); }
+.br-top .switch .txt { display: none; }
+.br-sub { font-size: 11px; color: var(--mu); margin: 14px 2px 6px; }
+.br-list > * + * { margin-top: 8px; }
+.br-card { background: var(--s2); border-radius: 11px; padding: 10px 12px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.04); }
+.br-card.waiting { box-shadow: inset 0 0 0 1px var(--lime); }
+.br-row { display: flex; align-items: center; }
+.br-row > * + * { margin-left: 6px; }
+.br-name { font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.br-state { font-size: 11px; color: var(--mu); flex: none; }
+.br-state.done { color: var(--lime); }
+.br-state.waiting, .br-state.error { color: #ff7a59; }
+.br-err { font-size: 11px; color: #ff7a59; margin-top: 4px; word-break: break-word; }
+.br-img { display: block; max-width: 100%; max-height: 160px; margin-top: 8px; border-radius: 8px; }
+.br-code { max-height: 360px; overflow: auto; background: #111117; border-radius: 8px; padding: 10px; font: 11px/1.45 Consolas, Menlo, monospace; white-space: pre; color: #f3f1ea; }
